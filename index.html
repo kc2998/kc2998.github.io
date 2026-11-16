@@ -261,9 +261,10 @@
       <span class="date">Sep. 2026 – Present</span>
       <div class="sub">Capstone Data Scientist, Columbia University (ENGI E4800)</div>
       <ul>
-        <li>Partner with SiteRx's heads of data science and data engineering to develop NLP methods that extract key clinical information from unstructured electronic health records.</li>
-        <li>Translate pharmaceutical clients' business questions into structured data extraction tasks and evaluation criteria.</li>
-        <li>Evaluate transformer based models, large language models, and agentic AI approaches for extracting and contextualizing clinical information from EHR text.</li>
+        <li>Partner with SiteRx's heads of data science and data engineering to develop NLP methods that extract clinical facts from unstructured electronic health records and map them to the OMOP Common Data Model.</li>
+        <li>Helped build an evaluation harness that benchmarks dictionary, fine tuned transformer, and LLM extractors on identical notes, after auditing the gold labels against the structured record through seven data quality checks.</li>
+        <li>Fine tuned a 109M parameter biomedical transformer and built a dictionary matcher over the Athena OMOP vocabulary, establishing the transformer and dictionary baselines for the team's benchmark.</li>
+        <li>Applied NLP to infer Alzheimer's disease state and progression from the clinical notes of 3,000 patients (word embeddings, mixed effects and survival models, PHATE), showing that notes capture cognitive decline the structured record misses.</li>
       </ul>
     </div>
 
@@ -271,15 +272,15 @@
       <h3>De Jager Lab, Columbia University Irving Medical Center</h3>
       <span class="date">Nov. 2022 – Present</span>
       <div class="sub">
-        Research Assistant (Nov. 2022 – Aug. 2025) · Graduate Researcher (May 2026 – Present)<br>
+        Computational Neuroimmunology Research Assistant (Nov. 2022 – Aug. 2025) · Graduate Researcher (May 2026 – Present)<br>
         Center for Translational and Computational Neuroimmunology.
         PI: <a href="https://www.neurology.columbia.edu/profile/philip-l-de-jager-md">Philip L. De Jager</a>
       </div>
       <ul>
-        <li>Led quality control and processing of the lab's human brain single nucleus multiome data (242 brains, 1.5M nuclei), producing a dataset used across 3 lab studies and supporting collaborating labs' analyses; presented the pipelines to department chairs.</li>
-        <li>Developed <a href="https://github.com/kc2998/BECCA">BECCA</a>, a machine learning package that estimates brain cell type proportions from bulk DNA methylation, unlocking over three thousand archived human DNAm profiles for cell type resolved analysis.</li>
-        <li>Designed statistical pipelines to identify genes that modify or mediate the effect of <i>APOE</i> ε4, the strongest genetic risk factor for Alzheimer's disease, using single nucleus RNA profiles from 424 human donors.</li>
-        <li>Presented research at the Alzheimer's Association International Conference (AAIC), representing Columbia University Irving Medical Center.</li>
+        <li>Led quality control and processing of the lab's human brain single nucleus multiome data (242 brains, 1.5M nuclei) in Python and R, producing a reproducible dataset used across 3 lab studies and by collaborating labs (PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/40196633/">40196633</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40060644/">40060644</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40475150/">40475150</a>); presented the pipelines to department chairs.</li>
+        <li>Developed <a href="https://github.com/kc2998/BECCA">BECCA</a>, a machine learning package that estimates brain cell type proportions from bulk DNA methylation, unlocking over 3,000 archived human DNAm profiles for cell type resolved analysis.</li>
+        <li>Designed custom statistical models (regression, mediation, bootstrapping) to identify genes that modify or mediate the effect of <i>APOE</i> ε4, the strongest genetic risk factor for Alzheimer's disease, using single nucleus RNA profiles from 424 human donors.</li>
+        <li>Automated large scale data processing pipelines across HPC environments (SLURM, SGE), leveraging parallelization to efficiently analyze thousands of biological samples.</li>
       </ul>
     </div>
 
