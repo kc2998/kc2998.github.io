@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Gates: choose the disease and measure, read the profile, write harmonization rules</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="10" y="20" width="330" height="230" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="24" y="34" width="92" height="28" rx="14.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="70.0" y="53.6" font-size="16" fill="#762A83" text-anchor="middle" font-weight="600">use_axis</text>
+<text x="26" y="96" font-size="14" fill="#808080">disease</text>
+<text x="190" y="96" font-size="14" fill="#808080">measure</text>
+<text x="276" y="96" font-size="14" fill="#808080">cover</text>
+<rect x="18" y="106" width="314" height="34" rx="6" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.2"/>
+<text x="26" y="129" font-size="16" fill="#222222">Alzheimer's disease</text>
+<text x="190" y="129" font-size="16" fill="#222222">MMSE</text>
+<text x="276" y="129" font-size="16" fill="#222222">85%</text>
+<text x="26" y="167" font-size="16" fill="#222222">Chronic kidney dis.</text>
+<text x="190" y="167" font-size="16" fill="#222222">eGFR</text>
+<text x="276" y="167" font-size="16" fill="#222222">78%</text>
+<text x="26" y="205" font-size="16" fill="#222222">Type 2 diabetes</text>
+<text x="190" y="205" font-size="16" fill="#222222">HbA1c</text>
+<text x="276" y="205" font-size="16" fill="#222222">64%</text>
+<text x="26" y="238" font-size="14" fill="#4A4A4A" font-style="italic">candidates ranked by coverage</text>
+<line x1="344" y1="135" x2="366" y2="135" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="372" y="20" width="270" height="230" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="386" y="34" width="83" height="28" rx="14.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="427.5" y="53.6" font-size="16" fill="#762A83" text-anchor="middle" font-weight="600">profile</text>
+<rect x="392" y="176.8" width="18" height="13.200000000000001" rx="2" fill="#C2A5CF"/>
+<rect x="414" y="168.0" width="18" height="22.0" rx="2" fill="#C2A5CF"/>
+<rect x="436" y="152.6" width="18" height="37.400000000000006" rx="2" fill="#C2A5CF"/>
+<rect x="458" y="132.8" width="18" height="57.2" rx="2" fill="#C2A5CF"/>
+<rect x="480" y="113.0" width="18" height="77.0" rx="2" fill="#C2A5CF"/>
+<rect x="502" y="104.19999999999999" width="18" height="85.80000000000001" rx="2" fill="#C2A5CF"/>
+<rect x="524" y="117.39999999999999" width="18" height="72.60000000000001" rx="2" fill="#C2A5CF"/>
+<rect x="546" y="141.6" width="18" height="48.400000000000006" rx="2" fill="#C2A5CF"/>
+<rect x="568" y="161.4" width="18" height="28.6" rx="2" fill="#C2A5CF"/>
+<rect x="590" y="174.6" width="18" height="15.400000000000002" rx="2" fill="#C2A5CF"/>
+<line x1="388" y1="190" x2="616" y2="190" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="388" y="214" font-size="15" fill="#4A4A4A">values, codes and units</text>
+<text x="388" y="238" font-size="15" fill="#4A4A4A">per measure; retest spread</text>
+<line x1="646" y1="135" x2="668" y2="135" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="674" y="20" width="316" height="230" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="688" y="34" width="101" height="28" rx="14.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="738.5" y="53.6" font-size="16" fill="#762A83" text-anchor="middle" font-weight="600">harmonize</text>
+<text x="690" y="94" font-size="15" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">target:</text>
+<text x="690" y="120" font-size="15" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">  disease: Alzheimer's</text>
+<text x="690" y="146" font-size="15" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">  measure: MMSE</text>
+<text x="690" y="172" font-size="15" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">harmonize:</text>
+<text x="690" y="198" font-size="15" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">  - MoCA coded as MMSE</text>
+<text x="690" y="238" font-size="14" fill="#4A4A4A" font-style="italic">every change goes to a log</text>
+<text x="10" y="286" font-size="15" fill="#808080">Invented example. Each gate prints what the data support; the choice is written to the config.</text>
+</svg>

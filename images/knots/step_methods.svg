@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Extractor methods: dictionary lookup, fine tuned transformer, LLM prompt</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="10" y="14" width="312" height="290" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="344" y="14" width="312" height="290" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="678" y="14" width="312" height="290" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="26" y="48" font-size="20" fill="#222222" font-weight="700">Dictionary</text>
+<text x="26" y="70" font-size="14" fill="#4A4A4A">names and synonyms from Athena</text>
+<text x="26" y="110" font-size="16" fill="#222222" xml:space="preserve" textLength="28.9" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">on </text>
+<rect x="53.896" y="96.24" width="98.32" height="19.2" rx="3" fill="#C2A5CF"/>
+<text x="54.896" y="110" font-size="16" fill="#222222" xml:space="preserve" textLength="96.3" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">lisinopril</text>
+<text x="151.216" y="110" font-size="16" fill="#222222" xml:space="preserve" textLength="48.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace"> for </text>
+<rect x="198.376" y="96.24" width="30.896" height="19.2" rx="3" fill="#A6DBA0"/>
+<text x="199.376" y="110" font-size="16" fill="#222222" xml:space="preserve" textLength="28.9" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">HTN</text>
+<text x="26" y="146" font-size="13" fill="#808080" font-weight="600">in the vocabulary</text>
+<text x="158" y="146" font-size="13" fill="#808080" font-weight="600">standard concept</text>
+<rect x="22" y="160" width="288" height="30" rx="6" fill="#C2A5CF"/>
+<text x="32" y="180" font-size="14" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">lisinopril</text>
+<text x="130" y="180" font-size="14" fill="#222222">→</text>
+<text x="150" y="180" font-size="14" fill="#222222">lisinopril</text>
+<rect x="22" y="196" width="288" height="30" rx="6" fill="#A6DBA0"/>
+<text x="32" y="216" font-size="14" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">HTN</text>
+<text x="130" y="216" font-size="14" fill="#222222">→</text>
+<text x="150" y="216" font-size="14" fill="#222222">Hypertensive disorder</text>
+<rect x="22" y="232" width="288" height="30" rx="6" fill="#EEEEEE"/>
+<text x="32" y="252" font-size="14" fill="#808080" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">CHF</text>
+<text x="130" y="252" font-size="14" fill="#808080">→</text>
+<text x="150" y="252" font-size="14" fill="#808080">Congestive heart failure</text>
+<text x="26" y="286" font-size="13" fill="#4A4A4A">longest match; rules for brands and doses</text>
+<text x="360" y="48" font-size="20" fill="#222222" font-weight="700">Fine tuned transformer</text>
+<text x="360" y="70" font-size="14" fill="#4A4A4A">Bio_ClinicalBERT, trained on labeled notes</text>
+<line x1="380" y1="130" x2="380" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="380" y1="130" x2="456" y2="170" stroke="#762A83" stroke-width="2.2"/>
+<line x1="380" y1="130" x2="536" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="380" y1="130" x2="606" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="130" x2="380" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="130" x2="456" y2="170" stroke="#762A83" stroke-width="2.2"/>
+<line x1="456" y1="130" x2="536" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="130" x2="606" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="130" x2="380" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="130" x2="456" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="130" x2="536" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="130" x2="606" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="130" x2="380" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="130" x2="456" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="130" x2="536" y2="170" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="130" x2="606" y2="170" stroke="#762A83" stroke-width="2.2"/>
+<line x1="380" y1="170" x2="380" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="380" y1="170" x2="456" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="380" y1="170" x2="536" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="380" y1="170" x2="606" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="170" x2="380" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="170" x2="456" y2="210" stroke="#762A83" stroke-width="2.2"/>
+<line x1="456" y1="170" x2="536" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="456" y1="170" x2="606" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="170" x2="380" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="170" x2="456" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="170" x2="536" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="536" y1="170" x2="606" y2="210" stroke="#762A83" stroke-width="2.2"/>
+<line x1="606" y1="170" x2="380" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="170" x2="456" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="170" x2="536" y2="210" stroke="#C8C8C8" stroke-width="1"/>
+<line x1="606" y1="170" x2="606" y2="210" stroke="#762A83" stroke-width="2.2"/>
+<circle cx="380" cy="130" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="456" cy="130" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="536" cy="130" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="606" cy="130" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="380" cy="170" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="456" cy="170" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="536" cy="170" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="606" cy="170" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="380" cy="210" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="456" cy="210" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="536" cy="210" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="606" cy="210" r="7" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+<rect x="368.5" y="90" width="23" height="24" rx="12" fill="#EEEEEE" stroke="#A0A0A0" stroke-width="1"/>
+<text x="380" y="107" font-size="12" fill="#222222" text-anchor="middle" font-weight="600">O</text>
+<line x1="380" y1="114" x2="380" y2="123" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="380" y1="217" x2="380" y2="236" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="364.97" y="236" width="30.06" height="28" rx="6" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+<text x="370.97" y="255" font-size="15" fill="#222222" xml:space="preserve" textLength="18.1" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">on</text>
+<rect x="434.5" y="90" width="43" height="24" rx="12" fill="#C2A5CF"/>
+<text x="456" y="107" font-size="12" fill="#222222" text-anchor="middle" font-weight="600">Drug</text>
+<line x1="456" y1="114" x2="456" y2="123" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="456" y1="217" x2="456" y2="236" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="404.85" y="236" width="102.3" height="28" rx="6" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+<text x="410.85" y="255" font-size="15" fill="#222222" xml:space="preserve" textLength="90.3" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">lisinopril</text>
+<rect x="524.5" y="90" width="23" height="24" rx="12" fill="#EEEEEE" stroke="#A0A0A0" stroke-width="1"/>
+<text x="536" y="107" font-size="12" fill="#222222" text-anchor="middle" font-weight="600">O</text>
+<line x1="536" y1="114" x2="536" y2="123" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="536" y1="217" x2="536" y2="236" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="516.455" y="236" width="39.09" height="28" rx="6" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+<text x="522.455" y="255" font-size="15" fill="#222222" xml:space="preserve" textLength="27.1" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">for</text>
+<rect x="568.0" y="90" width="76" height="24" rx="12" fill="#A6DBA0"/>
+<text x="606" y="107" font-size="12" fill="#222222" text-anchor="middle" font-weight="600">Condition</text>
+<line x1="606" y1="114" x2="606" y2="123" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="606" y1="217" x2="606" y2="236" stroke="#8C8C8C" stroke-width="1.2"/>
+<rect x="586.455" y="236" width="39.09" height="28" rx="6" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+<text x="592.455" y="255" font-size="15" fill="#222222" xml:space="preserve" textLength="27.1" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">HTN</text>
+<text x="360" y="286" font-size="13" fill="#4A4A4A">the weights learn a domain tag per token</text>
+<text x="694" y="48" font-size="20" fill="#222222" font-weight="700">LLM</text>
+<rect x="892" y="30" width="82" height="24" rx="12.0" fill="#EEEEEE" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="933.0" y="46.55" font-size="13" fill="#4A4A4A" text-anchor="middle" font-weight="600">optional</text>
+<text x="694" y="70" font-size="14" fill="#4A4A4A">a prompt and a structured answer</text>
+<rect x="690" y="82" width="288" height="74" rx="8" fill="#E7D4E8"/>
+<text x="700" y="104" font-size="13" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">List the clinical mentions in</text>
+<text x="700" y="124" font-size="13" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">this note as JSON: text, domain.</text>
+<text x="700" y="144" font-size="13" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Note: on lisinopril for HTN</text>
+<line x1="834.0" y1="160" x2="834.0" y2="178" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="690" y="182" width="288" height="90" rx="8" fill="#D9F0D3"/>
+<text x="700" y="204" font-size="13" fill="#222222" xml:space="preserve" textLength="180.0" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">[{"text": "lisinopril",</text>
+<text x="700" y="223" font-size="13" fill="#222222" xml:space="preserve" textLength="156.5" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">  "domain": "Drug"},</text>
+<text x="700" y="242" font-size="13" fill="#222222" xml:space="preserve" textLength="125.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace"> {"text": "HTN",</text>
+<text x="700" y="261" font-size="13" fill="#222222" xml:space="preserve" textLength="195.6" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">  "domain": "Condition"}]</text>
+<text x="694" y="292" font-size="13" fill="#4A4A4A">spans found by locating the quoted text</text>
+<line x1="166.0" y1="306" x2="166.0" y2="332" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500.0" y1="306" x2="500.0" y2="332" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="834.0" y1="306" x2="834.0" y2="332" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<rect x="10" y="336" width="980" height="40" rx="10" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="500" y="362" font-size="16" fill="#222222" text-anchor="middle" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">mentions: note_id, method, span_start, span_end, text, domain_id, confidence</text>
+<text x="10" y="408" font-size="15" fill="#808080">Invented note. extract_facts runs the transformer with a trusted part of the dictionary; an LLM plugs in through the same table.</text>
+</svg>

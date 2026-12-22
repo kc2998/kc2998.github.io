@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Extraction: clinical spans in five OMOP domains</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="10" y="20" width="380" height="240" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="26" y="50" font-size="14" fill="#808080" font-weight="600">EXAMPLE NOTE (INVENTED)</text>
+<text x="26" y="92" font-size="18" fill="#222222" xml:space="preserve" textLength="130.0" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">72 y/o with </text>
+<rect x="155.032" y="76.52" width="34.508" height="21.599999999999998" rx="3" fill="#A6DBA0"/>
+<text x="156.032" y="92" font-size="18" fill="#222222" xml:space="preserve" textLength="32.5" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">HTN</text>
+<text x="188.54000000000002" y="92" font-size="18" fill="#222222" xml:space="preserve" textLength="43.3" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">, on</text>
+<rect x="25" y="110.52" width="175.376" height="21.599999999999998" rx="3" fill="#C2A5CF"/>
+<text x="26" y="126" font-size="18" fill="#222222" xml:space="preserve" textLength="173.4" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">lisinopril 10 mg</text>
+<text x="199.376" y="126" font-size="18" fill="#222222" xml:space="preserve" textLength="75.9" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace"> daily.</text>
+<rect x="25" y="144.52" width="88.688" height="21.599999999999998" rx="3" fill="#D9F0D3"/>
+<text x="26" y="160" font-size="18" fill="#222222" xml:space="preserve" textLength="86.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">A1c 7.2%</text>
+<text x="112.688" y="160" font-size="18" fill="#222222" xml:space="preserve" textLength="86.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace"> today. </text>
+<rect x="198.376" y="144.52" width="56.18" height="21.599999999999998" rx="3" fill="#E7D4E8"/>
+<text x="199.376" y="160" font-size="18" fill="#222222" xml:space="preserve" textLength="54.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Never</text>
+<rect x="25" y="178.52" width="67.016" height="21.599999999999998" rx="3" fill="#E7D4E8"/>
+<text x="26" y="194" font-size="18" fill="#222222" xml:space="preserve" textLength="65.0" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">smoked</text>
+<text x="91.016" y="194" font-size="18" fill="#222222" xml:space="preserve" textLength="21.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">. </text>
+<rect x="111.688" y="178.52" width="121.196" height="21.599999999999998" rx="3" fill="#E0E0E0"/>
+<text x="112.688" y="194" font-size="18" fill="#222222" xml:space="preserve" textLength="119.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Colonoscopy</text>
+<text x="26" y="228" font-size="18" fill="#222222" xml:space="preserve" textLength="151.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">in 2021. Some </text>
+<rect x="176.704" y="212.52" width="99.524" height="21.599999999999998" rx="3" fill="#A6DBA0"/>
+<text x="177.704" y="228" font-size="18" fill="#222222" xml:space="preserve" textLength="97.5" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">dizziness</text>
+<text x="275.228" y="228" font-size="18" fill="#222222" xml:space="preserve" textLength="10.8" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<line x1="398" y1="140" x2="424" y2="140" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="430" y="20" width="560" height="240" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="446" y="50" font-size="14" fill="#808080" font-weight="600">span</text>
+<text x="640" y="50" font-size="14" fill="#808080" font-weight="600">domain</text>
+<text x="790" y="50" font-size="14" fill="#808080" font-weight="600">score</text>
+<text x="446" y="81" font-size="16" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">HTN</text>
+<rect x="640" y="64" width="132" height="26" rx="6" fill="#A6DBA0"/>
+<text x="706" y="82" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Condition</text>
+<text x="790" y="82" font-size="16" fill="#222222">0.99</text>
+<rect x="842" y="64" width="128" height="26" rx="13.0" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.2"/>
+<text x="906.0" y="81.55" font-size="13" fill="#1B7837" text-anchor="middle" font-weight="600">+ dictionary</text>
+<text x="446" y="113" font-size="16" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">lisinopril 10 mg</text>
+<rect x="640" y="96" width="132" height="26" rx="6" fill="#C2A5CF"/>
+<text x="706" y="114" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Drug</text>
+<text x="790" y="114" font-size="16" fill="#222222">0.98</text>
+<text x="446" y="145" font-size="16" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">A1c 7.2%</text>
+<rect x="640" y="128" width="132" height="26" rx="6" fill="#D9F0D3"/>
+<text x="706" y="146" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Measurement</text>
+<text x="790" y="146" font-size="16" fill="#222222">0.97</text>
+<text x="446" y="177" font-size="16" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Never smoked</text>
+<rect x="640" y="160" width="132" height="26" rx="6" fill="#E7D4E8"/>
+<text x="706" y="178" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Observation</text>
+<text x="790" y="178" font-size="16" fill="#222222">0.93</text>
+<text x="446" y="209" font-size="16" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Colonoscopy</text>
+<rect x="640" y="192" width="132" height="26" rx="6" fill="#E0E0E0" stroke="#A0A0A0" stroke-width="1"/>
+<text x="706" y="210" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Procedure</text>
+<text x="790" y="210" font-size="16" fill="#222222">0.96</text>
+<text x="446" y="241" font-size="16" fill="#808080" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">dizziness</text>
+<rect x="640" y="224" width="132" height="26" rx="6" fill="#A6DBA0"/>
+<text x="706" y="242" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Condition</text>
+<text x="790" y="242" font-size="16" fill="#808080">0.55</text>
+<rect x="842" y="224" width="128" height="26" rx="13.0" fill="#EEEEEE" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="906.0" y="241.55" font-size="13" fill="#4A4A4A" text-anchor="middle" font-weight="600">set aside</text>
+<text x="10" y="292" font-size="15" fill="#808080">A fine tuned span model tags every note; a trusted dictionary rescues Condition and Drug spans; unsure spans wait for review.</text>
+</svg>

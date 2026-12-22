@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Concept mapping: a cascade that keeps the first confident match</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="10" y="96" width="200" height="92" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="26" y="132" font-size="17" fill="#222222" xml:space="preserve" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">metformin 500 mg</text>
+<rect x="26" y="146" width="70" height="28" rx="14.0" fill="#C2A5CF"/>
+<text x="61.0" y="165.25" font-size="15" fill="#222222" text-anchor="middle" font-weight="600">Drug</text>
+<line x1="216" y1="142" x2="250" y2="142" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="258" y="14" width="330" height="46" rx="10" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="274" y="43" font-size="17" fill="#222222" font-weight="600">exact or synonym</text>
+<text x="572" y="43" font-size="14" fill="#4A4A4A" text-anchor="end">no match</text>
+<rect x="258" y="68" width="330" height="46" rx="10" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="274" y="97" font-size="17" fill="#222222" font-weight="600">domain rules</text>
+<text x="572" y="97" font-size="14" fill="#4A4A4A" text-anchor="end">ingredient, strength, form</text>
+<rect x="258" y="122" width="330" height="46" rx="10" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="274" y="151" font-size="17" fill="#808080" font-weight="600">normalization</text>
+<text x="572" y="151" font-size="14" fill="#808080" text-anchor="end">abbreviations, variants</text>
+<rect x="258" y="176" width="330" height="46" rx="10" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="274" y="205" font-size="17" fill="#808080" font-weight="600">semantic retrieval</text>
+<text x="572" y="205" font-size="14" fill="#808080" text-anchor="end">SapBERT</text>
+<rect x="258" y="230" width="330" height="46" rx="10" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="274" y="259" font-size="17" fill="#808080" font-weight="600">leave unmapped</text>
+<text x="572" y="259" font-size="14" fill="#808080" text-anchor="end">nothing confident</text>
+<line x1="596" y1="91" x2="640" y2="120" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="646" y="70" width="344" height="118" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="664" y="108" font-size="19" fill="#222222" font-weight="700">metformin 500 MG Oral Tablet</text>
+<text x="664" y="136" font-size="15" fill="#1B7837">Drug · RxNorm · standard concept</text>
+<text x="664" y="168" font-size="14" fill="#4A4A4A" font-style="italic">steps below it never run</text>
+<text x="10" y="292" font-size="15" fill="#808080">The order of steps is set by domain. A span that nothing matches with confidence is left unmapped, never guessed.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Text instrument: hide the coded facts and predict the measure from the rest</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<text x="10" y="52" font-size="15" fill="#808080" font-weight="600">NOTE</text>
+<text x="10" y="130" font-size="15" fill="#808080" font-weight="600">MASK</text>
+<text x="10" y="208" font-size="15" fill="#808080" font-weight="600">WORDS</text>
+<rect x="90" y="22" width="500" height="46" rx="10" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="108" y="53" font-size="18" fill="#222222" xml:space="preserve" textLength="216.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Needs help bathing. </text>
+<text x="324.72" y="53" font-size="18" fill="#1B7837" xml:space="preserve" textLength="97.5" lengthAdjust="spacingAndGlyphs" font-weight="700" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Donepezil</text>
+<text x="422.244" y="53" font-size="18" fill="#222222" xml:space="preserve" textLength="21.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">. </text>
+<text x="443.91600000000005" y="53" font-size="18" fill="#1B7837" xml:space="preserve" textLength="75.9" lengthAdjust="spacingAndGlyphs" font-weight="700" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">MMSE 18</text>
+<text x="519.768" y="53" font-size="18" fill="#222222" xml:space="preserve" textLength="10.8" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<rect x="90" y="100" width="500" height="46" rx="10" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="108" y="131" font-size="18" fill="#762A83" xml:space="preserve" textLength="195.0" lengthAdjust="spacingAndGlyphs" font-weight="700" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Needs help bathing</text>
+<text x="303.048" y="131" font-size="18" fill="#222222" xml:space="preserve" textLength="21.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">. </text>
+<rect x="324.72" y="116.24" width="97.524" height="18.900000000000002" rx="2" fill="#BDBDBD"/>
+<text x="422.244" y="131" font-size="18" fill="#222222" xml:space="preserve" textLength="21.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">. </text>
+<rect x="443.91600000000005" y="116.24" width="75.852" height="18.900000000000002" rx="2" fill="#BDBDBD"/>
+<text x="519.768" y="131" font-size="18" fill="#222222" xml:space="preserve" textLength="10.8" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<rect x="90" y="178" width="92" height="36" rx="18.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="136.0" y="201.25" font-size="15" fill="#222222" text-anchor="middle">help 0.58</text>
+<rect x="190" y="178" width="117" height="36" rx="18.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="248.5" y="201.25" font-size="15" fill="#222222" text-anchor="middle">bathing 0.58</text>
+<rect x="315" y="178" width="100" height="36" rx="18.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="365.0" y="201.25" font-size="15" fill="#222222" text-anchor="middle">needs 0.21</text>
+<line x1="425" y1="196" x2="453" y2="196" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="459" y="178" width="136" height="36" rx="18.0" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.2"/>
+<text x="527.0" y="201.25" font-size="15" fill="#1B7837" text-anchor="middle" font-weight="600">predicted MMSE</text>
+<rect x="670" y="22" width="320" height="192" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="688" y="56" font-size="16" fill="#4A4A4A">Facts blanked, numbers replaced,</text>
+<text x="688" y="80" font-size="16" fill="#4A4A4A">template lines dropped.</text>
+<text x="688" y="120" font-size="16" fill="#4A4A4A">Rarer words weigh more (TF IDF);</text>
+<text x="688" y="144" font-size="16" fill="#4A4A4A">ridge regression maps them to</text>
+<text x="688" y="168" font-size="16" fill="#4A4A4A">the measure, held out by patient.</text>
+<text x="688" y="198" font-size="16" fill="#1B7837" font-weight="600">The coded score checks it.</text>
+<text x="10" y="258" font-size="15" fill="#808080">Invented note. The measure is whatever the config names; here it is the Mini Mental State Examination (MMSE).</text>
+</svg>

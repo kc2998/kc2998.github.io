@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 790" width="1240" height="790" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>KNOTS pipeline: steps in order, with the three gates and the text chain</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="40" y="40" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="144.0" y="78.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">load</text>
+<text x="144.0" y="104.0" font-size="16" fill="#4A4A4A" text-anchor="middle">config to cohort</text>
+<rect x="288" y="40" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="392.0" y="78.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">run_qc</text>
+<text x="392.0" y="104.0" font-size="16" fill="#4A4A4A" text-anchor="middle">table, patient, note</text>
+<rect x="536" y="40" width="208" height="84" rx="12" fill="#E7D4E8" stroke="#762A83" stroke-width="1.5"/>
+<text x="640.0" y="78.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">use_axis</text>
+<text x="640.0" y="104.0" font-size="16" fill="#4A4A4A" text-anchor="middle">disease, measure</text>
+<rect x="784" y="40" width="208" height="84" rx="12" fill="#E7D4E8" stroke="#762A83" stroke-width="1.5"/>
+<text x="888.0" y="78.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">profile</text>
+<text x="888.0" y="104.0" font-size="16" fill="#4A4A4A" text-anchor="middle">codes, units</text>
+<rect x="1032" y="40" width="208" height="84" rx="12" fill="#E7D4E8" stroke="#762A83" stroke-width="1.5"/>
+<text x="1136.0" y="78.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">harmonize</text>
+<text x="1136.0" y="104.0" font-size="16" fill="#4A4A4A" text-anchor="middle">config rules, log</text>
+<line x1="252" y1="82" x2="282" y2="82" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500" y1="82" x2="530" y2="82" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="748" y1="82" x2="778" y2="82" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="996" y1="82" x2="1026" y2="82" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1136" y1="124" x2="1136" y2="174" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="288" y="180" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="392.0" y="218.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">extract scores</text>
+<text x="392.0" y="244.0" font-size="16" fill="#4A4A4A" text-anchor="middle">score in note</text>
+<rect x="536" y="180" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="640.0" y="218.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">clean_notes</text>
+<text x="640.0" y="244.0" font-size="16" fill="#4A4A4A" text-anchor="middle">templates, style</text>
+<rect x="784" y="180" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="888.0" y="218.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">describe</text>
+<text x="888.0" y="244.0" font-size="16" fill="#4A4A4A" text-anchor="middle">Table 1, survival</text>
+<rect x="1032" y="180" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="1136.0" y="218.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">split</text>
+<text x="1136.0" y="244.0" font-size="16" fill="#4A4A4A" text-anchor="middle">patient folds</text>
+<line x1="532" y1="222" x2="502" y2="222" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="780" y1="222" x2="750" y2="222" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1028" y1="222" x2="998" y2="222" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="392" y1="264" x2="392" y2="314" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="320" width="1200" height="150" rx="16" fill="#1B7837" stroke="#5AAE61" stroke-width="1.5" fill-opacity="0.1"/>
+<rect x="62" y="334" width="391" height="29" rx="14.5" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.2"/>
+<text x="257.5" y="354.45" font-size="17" fill="#1B7837" text-anchor="middle" font-weight="600">extract_facts: the text chain, one call</text>
+<rect x="90" y="378" width="196" height="74" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="188.0" y="411.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">dictionary</text>
+<text x="188.0" y="437.0" font-size="16" fill="#4A4A4A" text-anchor="middle">standard terms</text>
+<line x1="289" y1="415" x2="312" y2="415" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="316" y="378" width="196" height="74" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="414.0" y="411.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">span model</text>
+<text x="414.0" y="437.0" font-size="16" fill="#4A4A4A" text-anchor="middle">Bio_ClinicalBERT</text>
+<line x1="515" y1="415" x2="538" y2="415" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="542" y="378" width="196" height="74" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="640.0" y="411.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">ensemble</text>
+<text x="640.0" y="437.0" font-size="16" fill="#4A4A4A" text-anchor="middle">routing</text>
+<line x1="741" y1="415" x2="764" y2="415" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="768" y="378" width="196" height="74" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="866.0" y="411.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">context</text>
+<text x="866.0" y="437.0" font-size="16" fill="#4A4A4A" text-anchor="middle">negation, history</text>
+<line x1="967" y1="415" x2="990" y2="415" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="994" y="378" width="196" height="74" rx="12" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="1092.0" y="411.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">mapping</text>
+<text x="1092.0" y="437.0" font-size="16" fill="#4A4A4A" text-anchor="middle">OMOP concepts</text>
+<line x1="1136" y1="470" x2="1136" y2="514" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="520" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="144.0" y="558.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">patient_index</text>
+<text x="144.0" y="584.0" font-size="16" fill="#4A4A4A" text-anchor="middle">pace groups, words</text>
+<rect x="288" y="520" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="392.0" y="558.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">build_map</text>
+<text x="392.0" y="584.0" font-size="16" fill="#4A4A4A" text-anchor="middle">PHATE, events</text>
+<rect x="536" y="520" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="640.0" y="558.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">trajectory</text>
+<text x="640.0" y="584.0" font-size="16" fill="#4A4A4A" text-anchor="middle">stage, pace</text>
+<rect x="784" y="520" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="888.0" y="558.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">text instrument</text>
+<text x="888.0" y="584.0" font-size="16" fill="#4A4A4A" text-anchor="middle">text to measure</text>
+<rect x="1032" y="520" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="1136.0" y="558.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">score</text>
+<text x="1136.0" y="584.0" font-size="16" fill="#4A4A4A" text-anchor="middle">vs gold, train</text>
+<line x1="284" y1="562" x2="254" y2="562" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="532" y1="562" x2="502" y2="562" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="780" y1="562" x2="750" y2="562" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1028" y1="562" x2="998" y2="562" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<line x1="144" y1="604" x2="144" y2="654" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="660" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="144.0" y="698.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">report</text>
+<text x="144.0" y="724.0" font-size="16" fill="#4A4A4A" text-anchor="middle">HTML, no note text</text>
+<rect x="288" y="660" width="208" height="84" rx="12" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="392.0" y="698.0" font-size="21" fill="#222222" text-anchor="middle" font-weight="600">correct</text>
+<text x="392.0" y="724.0" font-size="16" fill="#4A4A4A" text-anchor="middle">planned</text>
+<line x1="284" y1="702" x2="254" y2="702" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<rect x="566" y="678" width="26" height="22" rx="5" fill="#E7D4E8" stroke="#762A83" stroke-width="1.5"/>
+<text x="606" y="695" font-size="18" fill="#808080">gate: you decide in the config</text>
+<rect x="566" y="716" width="26" height="22" rx="5" fill="#D9F0D3" stroke="#1B7837" stroke-width="1.5"/>
+<text x="606" y="733" font-size="18" fill="#808080">text chain, one call</text>
+</svg>

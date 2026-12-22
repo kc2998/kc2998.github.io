@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Note cleaning: template lines dropped, site style removed</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<rect x="10" y="20" width="440" height="190" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="26" y="56" font-size="16" fill="#222222" xml:space="preserve" textLength="221.5" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">CHIEF COMPLAINT: memory</text>
+<text x="26" y="88" font-size="16" fill="#222222" xml:space="preserve" textLength="231.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Here with daughter, more</text>
+<text x="26" y="120" font-size="16" fill="#222222" xml:space="preserve" textLength="173.4" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">confused at night.</text>
+<text x="26" y="152" font-size="16" fill="#808080" xml:space="preserve" textLength="289.0" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">ROS: negative except as noted.</text>
+<line x1="26" y1="146.88" x2="314.96" y2="146.88" stroke="#808080" stroke-width="1.5"/>
+<text x="26" y="184" font-size="16" fill="#808080" xml:space="preserve" textLength="269.7" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Electronically signed by ___</text>
+<line x1="26" y1="178.88" x2="295.69599999999997" y2="178.88" stroke="#808080" stroke-width="1.5"/>
+<rect x="338" y="135" width="90" height="25" rx="12.5" fill="#EEEEEE" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="383.0" y="152.05" font-size="13" fill="#4A4A4A" text-anchor="middle" font-weight="600">template</text>
+<line x1="456" y1="115" x2="486" y2="115" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="492" y="20" width="300" height="190" rx="12" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="508" y="56" font-size="16" fill="#222222" xml:space="preserve" textLength="221.5" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">CHIEF COMPLAINT: memory</text>
+<text x="508" y="88" font-size="16" fill="#222222" xml:space="preserve" textLength="231.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Here with daughter, more</text>
+<text x="508" y="120" font-size="16" fill="#222222" xml:space="preserve" textLength="173.4" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">confused at night.</text>
+<rect x="810" y="20" width="180" height="190" rx="12" fill="#E7D4E8" stroke="#762A83" stroke-width="1.5"/>
+<text x="900" y="62" font-size="16" fill="#762A83" text-anchor="middle" font-weight="600">site from text</text>
+<text x="840" y="112" font-size="15" fill="#4A4A4A">raw</text>
+<text x="960" y="112" font-size="18" fill="#222222" text-anchor="end" font-weight="600">0.60</text>
+<text x="840" y="146" font-size="15" fill="#4A4A4A">cleaned</text>
+<text x="960" y="146" font-size="18" fill="#222222" text-anchor="end" font-weight="600">0.33</text>
+<text x="900" y="188" font-size="14" fill="#4A4A4A" text-anchor="middle" font-style="italic">chance 0.33</text>
+<text x="10" y="242" font-size="15" fill="#808080">Invented note. If a model can still tell the site from cleaned text, the text carries house style, not patients.</text>
+</svg>

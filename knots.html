@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KNOTS · Kevin W. Chen</title>
+  <meta name="description" content="KNOTS: a Python toolkit that turns clinical notes in the OMOP Common Data Model into standard facts and disease trajectories. Columbia Data Science Institute capstone with SiteRx, 2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#fbfbfa; --surface:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e6e6e3; --accent:#1d4ed8; --accent-soft:#e8eefc; --tag:#f1f1ef; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#111214; --surface:#1a1b1e; --text:#ececec; --muted:#a1a1a6; --line:#2b2c30; --accent:#7aa2ff; --accent-soft:#1d2540; --tag:#24252a; }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:"Inter", system-ui, -apple-system, sans-serif; font-size:16px; line-height:1.65; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    nav { position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+    .nav-inner { max-width:920px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .nav-name { font-weight:700; color:var(--text); white-space:nowrap; }
+    .nav-links { display:flex; gap:18px; }
+    .nav-links a { color:var(--muted); font-size:14px; font-weight:500; white-space:nowrap; }
+    .nav-links a:hover { color:var(--text); text-decoration:none; }
+    main { max-width:920px; margin:0 auto; padding:0 20px 64px; }
+    header.page { padding-top:56px; padding-bottom:8px; }
+    .eyebrow { font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); font-weight:600; margin:0 0 10px; }
+    header.page h1 { font-family:"Source Serif 4", Georgia, serif; font-size:40px; line-height:1.15; margin:0 0 6px; }
+    .tagline { color:var(--muted); font-size:18px; margin:0 0 18px; }
+    .meta { font-size:15px; color:var(--muted); margin:0 0 4px; }
+    .meta b { color:var(--text); font-weight:600; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { font-size:14px; font-weight:500; padding:6px 14px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--text); }
+    .links a:hover { border-color:var(--accent); color:var(--accent); text-decoration:none; }
+    article h2 { font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); margin:56px 0 16px; font-weight:600; }
+    article h3 { font-size:19px; margin:40px 0 10px; }
+    article p { margin:0 0 14px; }
+    code { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.88em; background:var(--tag); padding:1px 5px; border-radius:4px; }
+    figure { margin:18px 0 22px; padding:16px; background:#ffffff; border:1px solid var(--line); border-radius:12px; }
+    figure img { display:block; width:100%; height:auto; }
+    .note { margin-top:48px; padding:14px 16px; border-left:3px solid var(--accent); background:var(--accent-soft); border-radius:0 8px 8px 0; font-size:14px; color:var(--text); }
+    footer { max-width:920px; margin:0 auto; padding:24px 20px 40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+    @media (max-width:640px) { header.page h1 { font-size:32px; } figure { padding:8px; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="index.html">Kevin W. Chen</a>
+    <div class="nav-links">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="https://github.com/sins42/siterx-capstone-2026">Code</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="page">
+    <p class="eyebrow">Project</p>
+    <h1>KNOTS</h1>
+    <p class="tagline">Knowledge from Notes, Organized into Trajectories and Statistics</p>
+    <p>KNOTS is a Python toolkit for studying disease progression from clinical notes stored in the OMOP Common Data Model. It checks the data, extracts clinical facts from the notes, maps them to standard concepts, and combines them with the structured record to estimate where each patient is in the disease and how fast they are moving. Each step reports checks on its own output alongside its results, and the toolkit is written to run on any OMOP cohort with notes.</p>
+    <p class="meta"><b>Context</b> Columbia Data Science Institute capstone with SiteRx, Fall 2026</p>
+    <p class="meta"><b>Team</b> Sindhuja Kumar, Kevin Chen, Ethan Kruger, Yuhan (Nancy) Ma, Winston Li</p>
+    <p class="meta"><b>Mentors</b> Daniel Barulli and Vijay Rangasamy (SiteRx); Yining Liu (Columbia)</p>
+    <div class="links">
+      <a href="https://github.com/sins42/siterx-capstone-2026">Code on GitHub</a>
+      <a href="index.html">Back to home</a>
+    </div>
+  </header>
+
+  <article>
+<h2>Background</h2>
+<p>Much of what a clinician knows about a patient is written in the note
+and never coded: a new symptom, a medication taken at home, a daughter's
+report that confusion is getting worse. Researchers, hospitals and drug
+developers can only count what is coded. KNOTS turns the text of a note
+into data they can use, in two ways.</p>
+<p>The first is standard facts: each clinical fact in a note is found,
+labeled with its context and mapped to an OMOP concept, so it can be
+counted like any coded record. The second is the signal in the text
+itself: once every coded fact is hidden, the words that remain ("needs
+help bathing") still say a good deal about how advanced a disease is.
+KNOTS measures how much of a disease measure those words carry and uses
+them, with the measured values, to place every visit and every patient
+on the course of the disease.</p>
+<h2>Pipeline</h2>
+<figure><img src="images/knots/pipeline_schema.svg" alt="The KNOTS pipeline" loading="lazy"></figure>
+<p>One object, a <code>NoteCohort</code>, carries the data through every
+step, and each step is a function that adds its results and prints a
+short log of checks. The dataset, the disease and the measure come from
+one config file, so the same calls run on any OMOP cohort. Purple steps
+are gates, where you read what the data support and record a decision in
+the config before going on. The figures below use invented examples.</p>
+<h3>Quality control</h3>
+<p><code>run_qc</code> checks the OMOP tables and notes before anything
+is modeled. Each finding falls in one of three bins: how a column is
+coded (table), a record that does not make sense (patient), or text that
+cannot be used (note). Every flagged row is indexed, so a finding can be
+traced back to the rows behind it, and the report lists failures and
+warnings first.</p>
+<figure><img src="images/knots/step_qc.svg" alt="Quality control" loading="lazy"></figure>
+<h3>Disease, measure and
+harmonization</h3>
+<p>Three gates set up the study. <code>propose_axes</code> ranks the
+diseases and measures the cohort can support, by how many patients have
+them, and <code>use_axis</code> records your choice.
+<code>profile</code> shows each measure's values, codes and units and
+how much it varies between close repeat tests. <code>harmonize</code>
+applies the rules you write in the config, such as recoding rows filed
+under the wrong measure, and logs every change. <code>split</code> then
+assigns patients to folds, and <code>describe</code> writes Table 1 and
+the basic survival and decline models before any text is used.</p>
+<figure><img src="images/knots/step_gates.svg" alt="Gates" loading="lazy"></figure>
+<h3>Note cleaning</h3>
+<p><code>clean_notes</code> drops template lines (review of systems
+boilerplate, signature blocks) and removes the house style of each site.
+A classifier that guesses the site from the text checks the result: on
+raw notes it can, on cleaned notes it should fall to chance, so that
+later models learn about patients rather than about who wrote the
+note.</p>
+<figure><img src="images/knots/step_clean.svg" alt="Note cleaning" loading="lazy"></figure>
+<h3>Extraction</h3>
+<p>KNOTS can find clinical mentions in three ways, and each writes the
+same mention table, so later steps do not depend on which one ran. A
+dictionary looks up every name and synonym in the OMOP vocabularies. A
+transformer, Bio_ClinicalBERT fine tuned on labeled notes, tags each
+word with a domain. An LLM can be prompted to list the mentions as
+structured text; it was tested, but with the transformer in place it
+added nothing measurable, so it is kept on the research branch rather
+than in the default chain.</p>
+<figure><img src="images/knots/step_methods.svg" alt="Extractor methods" loading="lazy"></figure>
+<p><code>extract_facts</code> runs the default chain in one call. The
+fine tuned model tags clinical spans in five OMOP domains, each with a
+confidence score. A trusted subset of the dictionary rescues Condition
+and Drug spans the model is unsure about, adds ones it missed and fixes
+span edges. Spans that stay below the cutoff are kept in a separate tier
+for review rather than counted.</p>
+<figure><img src="images/knots/step_extract.svg" alt="Extraction" loading="lazy"></figure>
+<h3>Context</h3>
+<p>Every mention is labeled for negation (present or denied), time
+(current, past or hypothetical) and experiencer (patient or family), and
+written to the standard OMOP NOTE_NLP fields. medspaCy ConText rules
+settle the clear cases; an optional LLM adjudicator takes only the spans
+the rules flag as hard. Later steps count only mentions that are present
+and about the patient.</p>
+<figure><img src="images/knots/step_context.svg" alt="Context" loading="lazy"></figure>
+<h3>Concept mapping</h3>
+<p><code>map_concepts</code> links each mention to a standard OMOP
+concept with a cascade: exact and synonym matches, domain rules (for
+drugs: ingredient, strength and form), lexical normalization, then
+semantic retrieval with SapBERT. The order is set by domain and the
+first confident match is kept. A mention that nothing matches with
+confidence is left unmapped, never guessed. If the cohort has gold
+labels, <code>score</code> compares spans and concepts with them.</p>
+<figure><img src="images/knots/step_mapping.svg" alt="Concept mapping" loading="lazy"></figure>
+<h3>Text instrument</h3>
+<p><code>fit_text_instrument</code> asks how much of the disease measure
+the note text carries. The coded facts are blanked, numbers replaced and
+template lines dropped; the remaining words are weighted by TF IDF and a
+ridge regression predicts the measure, out of fold by patient. When the
+measure is also recorded in the structured data at the same visit, that
+value is the independent check.</p>
+<figure><img src="images/knots/step_instrument.svg" alt="Text instrument" loading="lazy"></figure>
+<h3>Disease clock</h3>
+<p><code>fit_trajectory</code> places each patient on a disease clock
+with two numbers: stage, how far along the disease the patient is, and
+pace, how fast they move along it. Both come from the measured values
+and the notes up to each visit. Two patients with the same time since
+diagnosis can be far apart on both.</p>
+<figure><img src="images/knots/step_clock.svg" alt="Disease clock" loading="lazy"></figure>
+<h3>Maps and the patient index</h3>
+<p><code>build_map</code> lays out visits with PHATE by stage, pace and
+the words so far, and finds branches such as a faster and a usual pace
+arm. Branches are tested against shuffled slopes, so a split that comes
+from writing style alone does not pass. <code>patient_index</code>
+writes one row per patient with every estimate, and <code>report</code>
+collects the checks, figures and tables into one HTML page that never
+contains note text.</p>
+<figure><img src="images/knots/step_map.svg" alt="Maps and the patient index" loading="lazy"></figure>
+
+    <p class="note">The figures on this page use invented examples. No SiteRx data, derived tables or note text appear here or in the repository; the data used to build KNOTS is covered by the project agreement.</p>
+  </article>
+</main>
+
+<footer>
+  © 2026 Kevin W. Chen · <a href="index.html">kc2998.github.io</a>
+</footer>
+
+</body>
+</html>

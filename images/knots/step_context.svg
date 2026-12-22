@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" font-family="Calibri, Carlito, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<title>Context: negation, time and experiencer for every mention</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8C8C8C"/></marker></defs>
+<text x="560" y="30" font-size="14" fill="#808080" font-weight="600">negation</text>
+<text x="700" y="30" font-size="14" fill="#808080" font-weight="600">time</text>
+<text x="850" y="30" font-size="14" fill="#808080" font-weight="600">experiencer</text>
+<rect x="10" y="44" width="490" height="42" rx="8" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="24" y="72" font-size="17" fill="#222222" xml:space="preserve" textLength="71.6" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Denies </text>
+<rect x="94.638" y="57.38" width="104.34" height="20.4" rx="3" fill="#A6DBA0"/>
+<text x="95.638" y="72" font-size="17" fill="#222222" xml:space="preserve" textLength="102.3" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">chest pain</text>
+<text x="197.978" y="72" font-size="17" fill="#222222" xml:space="preserve" textLength="10.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<line x1="508" y1="65" x2="540" y2="65" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="548" y="50" width="132" height="30" rx="15.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="614.0" y="70.25" font-size="15" fill="#762A83" text-anchor="middle" font-weight="600">denied</text>
+<rect x="688" y="50" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="754.0" y="70.25" font-size="15" fill="#4A4A4A" text-anchor="middle">current</text>
+<rect x="838" y="50" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="904.0" y="70.25" font-size="15" fill="#4A4A4A" text-anchor="middle">patient</text>
+<rect x="10" y="96" width="490" height="42" rx="8" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="24" y="124" font-size="17" fill="#222222" xml:space="preserve" textLength="112.6" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">History of </text>
+<rect x="135.574" y="109.38" width="63.403999999999996" height="20.4" rx="3" fill="#A6DBA0"/>
+<text x="136.574" y="124" font-size="17" fill="#222222" xml:space="preserve" textLength="61.4" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">stroke</text>
+<text x="197.978" y="124" font-size="17" fill="#222222" xml:space="preserve" textLength="92.1" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace"> in 2019.</text>
+<line x1="508" y1="117" x2="540" y2="117" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="548" y="102" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="614.0" y="122.25" font-size="15" fill="#4A4A4A" text-anchor="middle">present</text>
+<rect x="688" y="102" width="132" height="30" rx="15.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="754.0" y="122.25" font-size="15" fill="#762A83" text-anchor="middle" font-weight="600">past</text>
+<rect x="838" y="102" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="904.0" y="122.25" font-size="15" fill="#4A4A4A" text-anchor="middle">patient</text>
+<rect x="10" y="148" width="490" height="42" rx="8" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="24" y="176" font-size="17" fill="#222222" xml:space="preserve" textLength="245.6" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Return if you develop a </text>
+<rect x="268.616" y="161.38" width="53.17" height="20.4" rx="3" fill="#A6DBA0"/>
+<text x="269.616" y="176" font-size="17" fill="#222222" xml:space="preserve" textLength="51.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">fever</text>
+<text x="320.786" y="176" font-size="17" fill="#222222" xml:space="preserve" textLength="10.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<line x1="508" y1="169" x2="540" y2="169" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="548" y="154" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="614.0" y="174.25" font-size="15" fill="#4A4A4A" text-anchor="middle">present</text>
+<rect x="688" y="154" width="132" height="30" rx="15.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="754.0" y="174.25" font-size="15" fill="#762A83" text-anchor="middle" font-weight="600">hypothetical</text>
+<rect x="838" y="154" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="904.0" y="174.25" font-size="15" fill="#4A4A4A" text-anchor="middle">patient</text>
+<rect x="10" y="200" width="490" height="42" rx="8" fill="#FAFAFA" stroke="#A0A0A0" stroke-width="1.5"/>
+<text x="24" y="228" font-size="17" fill="#222222" xml:space="preserve" textLength="112.6" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">Mother had </text>
+<rect x="135.574" y="213.38" width="135.042" height="20.4" rx="3" fill="#A6DBA0"/>
+<text x="136.574" y="228" font-size="17" fill="#222222" xml:space="preserve" textLength="133.0" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">breast cancer</text>
+<text x="269.616" y="228" font-size="17" fill="#222222" xml:space="preserve" textLength="10.2" lengthAdjust="spacingAndGlyphs" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">.</text>
+<line x1="508" y1="221" x2="540" y2="221" stroke="#8C8C8C" stroke-width="2" marker-end="url(#a)"/>
+<rect x="548" y="206" width="132" height="30" rx="15.0" fill="#F2F2F2" stroke="#A0A0A0" stroke-width="1.2"/>
+<text x="614.0" y="226.25" font-size="15" fill="#4A4A4A" text-anchor="middle">present</text>
+<rect x="688" y="206" width="132" height="30" rx="15.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="754.0" y="226.25" font-size="15" fill="#762A83" text-anchor="middle" font-weight="600">past</text>
+<rect x="838" y="206" width="132" height="30" rx="15.0" fill="#E7D4E8" stroke="#762A83" stroke-width="1.2"/>
+<text x="904.0" y="226.25" font-size="15" fill="#762A83" text-anchor="middle" font-weight="600">family</text>
+<text x="10" y="270" font-size="15" fill="#808080">Invented sentences. ConText rules settle the clear cases; an optional LLM takes only the spans the rules flag.</text>
+</svg>
